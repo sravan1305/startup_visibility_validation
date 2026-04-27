@@ -1,6 +1,11 @@
 # Startup Visibility & Validation
 
 A monthly AI visibility and validation workflow for early-stage startups, built as a Claude Project that combines [Peec AI MCP](https://peec.ai/) and [Tavily MCP](https://tavily.com/) to surface where opportunities exist *before* visibility is established — and produce a concrete 30-day iteration plan.
+---
+
+## Sample run
+
+See an example of the workflow in action: [sample chat](https://claude.ai/share/4ed07188-6d98-4b81-87ee-d19e2b317abd)
 
 ---
 
@@ -86,3 +91,4 @@ The workflow is designed to be re-run monthly to track:
 ## Files
 
 - [prompt.md](prompt.md) — the full system prompt driving the analysis
+
